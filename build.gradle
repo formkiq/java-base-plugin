@@ -14,7 +14,7 @@ def isNonStable = { String version ->
 }
 
 group   'com.formkiq.gradle'
-version '1.0.13'
+version '1.0.14'
 
 java {
   toolchain {
@@ -41,11 +41,11 @@ dependencies {
   implementation 'com.github.spotbugs:com.github.spotbugs.gradle.plugin:6.4.8'
   implementation 'com.diffplug.spotless:com.diffplug.spotless.gradle.plugin:8.10.4'
   implementation 'com.github.ben-manes.versions:com.github.ben-manes.versions.gradle.plugin:0.53.0'
-  implementation 'com.formkiq.gradle.graalvm-native-plugin:com.formkiq.gradle.graalvm-native-plugin.gradle.plugin:1.7.7'
+  implementation 'com.formkiq.gradle.graalvm-native-plugin:com.formkiq.gradle.graalvm-native-plugin.gradle.plugin:1.7.8'
   implementation 'org.owasp.dependencycheck:org.owasp.dependencycheck.gradle.plugin:12.2.0'
 
   // can use for local graalvm.native-plugin use
-  // implementation "com.formkiq.gradle:graalvm-native-plugin:1.7.7"
+  // implementation "com.formkiq.gradle:graalvm-native-plugin:1.7.8"
   testImplementation platform("org.spockframework:spock-bom:2.4-groovy-5.0")
   testImplementation 'org.spockframework:spock-core'
 }
